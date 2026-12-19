@@ -69,7 +69,7 @@
 
 
 
-
+def registry = 'https://trial14nf6f.jfrog.io/'
 pipeline {
     agent any
 
